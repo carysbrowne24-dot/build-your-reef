@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#073943">
+  <title>Build Your Reef | Fairfield, CT</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./app.js" defer></script>
+</head>
+<body id="home">
+  <a class="skip" href="#build">Skip to meal builder</a>
+  <div class="disclaimer">This website was created for educational purposes only and does not represent or reflect the official website of the business.</div>
+  <header class="masthead">
+    <div class="wrap nav">
+      <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">≈</span><span>The Reef Shack<small>FAIRFIELD, CT</small></span></a>
+      <nav aria-label="Main navigation">
+        <a href="#home">Home</a><a href="#build">Build Your Meal</a><a href="#about">About</a><a class="official" href="https://thereefshack.toast.site/order">Official Menu</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">THE REEF SHACK MEAL BUILDER</div>
+          <h1 id="title">Build Your<br><em>Reef.</em></h1>
+          <p class="tagline">Your cravings. Your combo. Your Reef.</p>
+          <p class="hero-description">Find your main, add something on the side, and build a meal worth heading to Reef Road for.</p>
+          <a class="button primary" href="#build">Build My Meal <span aria-hidden="true">↓</span></a>
+        </div>
+        <figure class="hero-figure">
+          <img src="./assets/hero.webp" alt="Illustration of a lobster roll with crinkle-cut fries and lemon">
+          <figcaption>Illustrative food image</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section id="build" class="builder wrap" aria-label="Build your meal">
+      <div class="steps-header">
+        <ol class="steps" aria-label="Meal builder steps">
+          <li><span>1</span> Craving</li><li><span>2</span> Main</li><li><span>3</span> Extras</li><li><span>4</span> Your Meal</li>
+        </ol>
+        <progress id="progress" max="4" value="0" aria-label="Stages completed"></progress>
+      </div>
+      <div class="builder-grid">
+        <div class="panel">
+          <div id="stage"></div>
+          <p id="feedback" role="status"></p>
+        </div>
+        <aside class="sidebar" aria-label="Meal controls">
+          <div class="budget-box">
+            <label for="budget">Meal budget</label>
+            <select id="budget">
+              <option value="Infinity">No budget limit</option>
+              <option value="1500">Under $15</option>
+              <option value="2500">Under $25</option>
+              <option value="3500">Under $35</option>
+            </select>
+            <button id="random" class="button surprise" type="button"><span aria-hidden="true">✦</span> Surprise Me</button>
+          </div>
+          <div class="subtotal-box" aria-live="polite">
+            <span>Estimated subtotal</span>
+            <strong id="subtotal">$0.00</strong>
+            <p id="meal-count">Choose a main to get started.</p>
+          </div>
+        </aside>
+      </div>
+      <p class="price-note">Prices are estimates, exclude taxes and additional charges, and may change. Confirm prices and availability on the official ordering website. Meal selections stay in this educational builder and are not transferred to the restaurant. Food imagery is AI-generated and illustrative.</p>
+    </section>
+    <section id="about" class="about">
+      <div class="wrap about-inner">
+        <div><div class="eyebrow">257 REEF ROAD · FAIRFIELD, CT</div><h2>About The Reef Shack</h2></div>
+        <div><p>The Reef Shack American Bar and Grill is a casual Fairfield restaurant serving seafood, burgers, sandwiches, pizza, bowls, salads, appetizers, and breakfast. Pickup and delivery are available through its official ordering site.</p><a href="https://thereefshack.toast.site/">Visit The Reef Shack</a></div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap footer-inner"><span>Build Your Reef · MKTG 2241 Digital Marketing</span><a href="#home">Back to top ↑</a></div></footer>
+</body>
+</html>
